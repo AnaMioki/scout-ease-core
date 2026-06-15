@@ -29,4 +29,52 @@ public class Mensalidade {
     @ManyToOne
     @JoinColumn(name = "escoteiro_id")
     private Escoteiro escoteiro;
+
+    public Long getIdMensalidade() {
+        return idMensalidade;
+    }
+
+    public void setIdMensalidade(Long idMensalidade) {
+        this.idMensalidade = idMensalidade;
+    }
+
+    public BigDecimal getValor() {
+        return valor;
+    }
+
+    public void setValor(BigDecimal valor) {
+        this.valor = valor;
+    }
+
+    public LocalDate getMesReferencia() {
+        return mesReferencia;
+    }
+
+    public void setMesReferencia(LocalDate mesReferencia) {
+        this.mesReferencia = mesReferencia;
+    }
+
+    public LocalDate getDataPagamento() {
+        return dataPagamento;
+    }
+
+    public void setDataPagamento(LocalDate dataPagamento) {
+        this.dataPagamento = dataPagamento;
+    }
+
+    public StatusMensalidade getStatus() {
+        return status;
+    }
+
+    public void setStatus(StatusMensalidade status) {
+        this.status = status;
+    }
+
+    public Escoteiro getEscoteiro() {
+        return escoteiro;
+    }
+
+    public void setEscoteiro(Escoteiro escoteiro) {
+        this.escoteiro = escoteiro;
+    }
 }
